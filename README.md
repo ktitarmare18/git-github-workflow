@@ -1,55 +1,38 @@
-
 # Git & GitHub Workflow Project
 
 ## Overview
-This project demonstrates practical Git version control
-and GitHub collaboration workflows using an Ubuntu EC2 instance.
+A hands-on project demonstrating Git version control and GitHub collaboration workflows using an Ubuntu EC2 instance.
 
 ## Skills Practiced
 - Git repository initialization
-- Git staging and commits
-- Branching and merging
-- Merge conflict resolution
+- Staging and committing changes
+- Branch creation and management
+- Branch merging
+- Merge conflict creation and resolution
+- Git history and version tracking
 - GitHub remote repository management
 - Push and pull operations
 - Pull Request workflow
 - Git tags and releases
 
 ## Environment
-- Ubuntu Linux
 - AWS EC2
+- Ubuntu Linux
 - Git
 - GitHub
 - Bash
 
-## Project Goal
-Build practical version control skills used in real-world DevOps workflows.# Git & GitHub Workflow Project
-
-## Overview
-This project demonstrates practical Git version control
-and GitHub collaboration workflows using an Ubuntu EC2 instance.
-
-## Skills Practiced
-- Git repository initialization
-- Git staging and commits
-- Branching and merging
-- Merge conflict resolution
-- GitHub remote repository management
-- Push and pull operations
-- Pull Request workflow
-- Git tags and releases
-
-## Environment
-- Ubuntu Linux
-- AWS EC2
-- Git
-- GitHub
-- Bash
-
-## Project Goal
-Build practical version control skills used in real-world DevOps workflows.
+## Project Structure
+git-github-workflow/
+├── README.md
+├── docs/
+│   └── git-commands.md
+└── scripts/
+    └── git_workflow.sh
 
 ## Project Status
 Version: 2.0
-Maintained by: DevOps Engineer
 Merge Conflict Status: Resolved
+
+## Project Goal
+Demonstrate practical Git and GitHub workflows commonly used in DevOps engineering teams.
