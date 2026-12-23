@@ -47,3 +47,7 @@ and GitHub collaboration workflows using an Ubuntu EC2 instance.
 
 ## Project Goal
 Build practical version control skills used in real-world DevOps workflows.
+
+## Project Status
+Version: 1.0
+Maintained by: DevOps Team
