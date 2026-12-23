@@ -1,3 +1,4 @@
+
 # Git & GitHub Workflow Project
 
 ## Overview
@@ -49,5 +50,6 @@ and GitHub collaboration workflows using an Ubuntu EC2 instance.
 Build practical version control skills used in real-world DevOps workflows.
 
 ## Project Status
-Version: 1.0
-Maintained by: DevOps Team
+Version: 2.0
+Maintained by: DevOps Engineer
+Merge Conflict Status: Resolved
