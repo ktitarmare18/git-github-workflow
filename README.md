@@ -1,38 +1,104 @@
+
 # Git & GitHub Workflow Project
 
-## Overview
-A hands-on project demonstrating Git version control and GitHub collaboration workflows using an Ubuntu EC2 instance.
+## Project Overview
 
-## Skills Practiced
-- Git repository initialization
-- Staging and committing changes
-- Branch creation and management
-- Branch merging
-- Merge conflict creation and resolution
-- Git history and version tracking
-- GitHub remote repository management
-- Push and pull operations
-- Pull Request workflow
-- Git tags and releases
+This project demonstrates practical Git and GitHub workflows used in real-world DevOps environments.
 
-## Environment
+The project was developed on an Ubuntu EC2 instance and covers version control, branching strategies, merge conflict resolution, Pull Requests, and Bash-based Git automation.
+
+## Technologies Used
+
 - AWS EC2
 - Ubuntu Linux
 - Git
 - GitHub
-- Bash
+- Bash Scripting
 
 ## Project Structure
+
+```text
 git-github-workflow/
 ├── README.md
+├── .gitignore
 ├── docs/
-│   └── git-commands.md
+│   ├── git-commands.md
+│   └── pull-request-workflow.md
 └── scripts/
     └── git_workflow.sh
+```
+
+## Key Features
+
+### 1. Git Version Control
+- Repository initialization
+- Git configuration
+- Staging and committing changes
+- Viewing commit history
+
+### 2. Branch Management
+- Creating feature branches
+- Switching between branches
+- Merging feature branches
+- Resolving merge conflicts
+
+### 3. GitHub Collaboration
+- Creating a remote GitHub repository
+- Pushing local branches to GitHub
+- Creating Pull Requests
+- Reviewing and merging Pull Requests
+
+### 4. Git Workflow Automation
+
+Created a Bash script that automatically displays:
+
+- Current Git branch
+- Repository status
+- Recent commit history
+- Configured remote repositories
+
+Run the automation script:
+
+```bash
+./scripts/git_workflow.sh
+```
+
+### 5. Git Ignore Configuration
+
+Added `.gitignore` to exclude:
+- Temporary files
+- Environment files
+- SSH private keys
+- Backup files
+
+## Learning Outcomes
+
+Through this project, I gained practical experience in:
+
+- Git version control
+- Git branching and merging
+- Merge conflict resolution
+- GitHub Pull Request workflow
+- Bash scripting
+- Linux command-line operations
+- DevOps collaboration practices
+
+## Environment
+
+- Cloud Platform: AWS EC2
+- Operating System: Ubuntu
+- Version Control: Git
+- Repository Hosting: GitHub
 
 ## Project Status
-Version: 2.0
-Merge Conflict Status: Resolved
 
-## Project Goal
-Demonstrate practical Git and GitHub workflows commonly used in DevOps engineering teams.
+**Completed**
+
+Built as part of my hands-on journey toward becoming a DevOps & Cloud Engineer.
+
+## Author
+
+Konal Titarmare
+
+GitHub: https://github.com/ktitarmare18
+
